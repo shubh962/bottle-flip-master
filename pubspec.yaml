@@ -1,0 +1,29 @@
+name: bottle_flip_master
+description: Bottle Flip Master - HTML5 game in a WebView with Google Play Billing and AdMob.
+publish_to: 'none'
+version: 1.0.3+3
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0
+  webview_flutter_android: ^4.0.0
+  in_app_purchase: ^3.2.0
+  google_mobile_ads: ^5.2.0
+  url_launcher: ^6.3.0
+  http: ^1.2.0
+  web: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/www/

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/bottle_flip_master.iml" filepath="$PROJECT_DIR$/bottle_flip_master.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/bottle_flip_master_android.iml" filepath="$PROJECT_DIR$/android/bottle_flip_master_android.iml" />
+    </modules>
+  </component>
+</project>

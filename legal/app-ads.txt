@@ -1,0 +1,3 @@
+# Place this file at https://YOUR-DEVELOPER-WEBSITE/app-ads.txt (root of the domain listed in Google Play)
+# Replace pub-0000000000000000 with your AdMob publisher ID (AdMob > Settings > Account information)
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
